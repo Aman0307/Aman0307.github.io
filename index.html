@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Aman Singh, software engineer</title>
+<meta name="claude:search" content="Personal portfolio website of Aman Singh, Senior Software Engineer at Ericsson. Clear sections for about, education, experience, projects and contact, in soft light green and beige. Projects cover machine learning on MRI scans and a custom search engine.">
+<meta name="description" content="Aman Singh, Senior Software Engineer at Ericsson, working in Java, Python and DevOps automation.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Quicksand:wght@600;700&display=swap">
+<style>
+:root{color-scheme:only light;--fill:#b7dabb;--bg:#f7ffe0;--card:#fff;--line:#dfe9bd;--ink:#2e3820;--soft:#5b654a;--lav:#e7f3c3;--mint:#f5ecdb;--sky:#f5ecdb;--peach:#f3f8e2;--deep:#35603f;--on:#23402b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Quicksand,"Nunito Sans",system-ui,sans-serif;font-weight:700;line-height:1.15;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,40px);margin-bottom:36px}h3{font-size:23px}
+p{margin:0;max-width:66ch}a{color:inherit;text-underline-offset:4px}ul{margin:0;padding-left:20px}li+li{margin-top:8px}
+.w{max-width:1120px;margin:auto;padding-inline:clamp(16px,4vw,40px)}
+section{padding-block:clamp(52px,7vw,88px)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(20px,3vw,36px)}
+.when{color:var(--soft);font-weight:600}
+.btn{font:700 16px "Nunito Sans",sans-serif;min-height:46px;border-radius:23px;border:2px solid var(--deep);background:none;color:var(--deep);padding:8px 22px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.fill{background:var(--fill);color:var(--on)}.acts{display:flex;flex-wrap:wrap;gap:12px}
+:focus-visible{outline:3px solid var(--deep);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.bar{position:sticky;top:0;z-index:2;background:var(--bg)}
+nav{display:flex;align-items:center;gap:4px 26px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;font-weight:600;text-decoration:none;min-height:56px;display:inline-flex;align-items:center}
+nav a:hover{text-decoration:underline}nav a:first-child{font:700 21px Quicksand,sans-serif;margin-right:auto}
+@media(max-width:640px){nav a:first-child{display:none}nav{gap:20px}}
+</style>
+<div class="bar"><nav class="w" aria-label="Main"><a href="#top">Aman Singh</a><a href="#about">About</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></div>
+
+<style>
+.hero .w{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px clamp(32px,6vw,88px);align-items:center}
+h1{font-size:clamp(38px,5.6vw,58px)}
+.hero p{font-size:20px;margin:18px 0 30px;max-width:46ch}
+.face{position:relative;justify-self:center;width:min(100%,360px);aspect-ratio:1}
+.face::before,.face::after{content:"";position:absolute;border-radius:50%}
+.face::before{inset:-7% 9% 9% -7%;background:#ecdcc0}.face::after{inset:10% -7% -7% 10%;background:#dcebc0}
+.face img{position:relative;z-index:1;width:100%;height:100%;display:block;border-radius:50%;background:var(--fill);border:8px solid var(--card)}
+@media(max-width:760px){.hero .w{grid-template-columns:minmax(0,1fr)}.face{width:200px;order:-1;justify-self:start;margin:12px 0 0 14px}}
+</style>
+<section class="hero" id="top"><div class="w">
+<div><h1>Hi, I’m Aman Singh.</h1>
+<p>I’m a Senior Software Engineer at Ericsson. I work in Java and Python, and build the tests, tools and automation that make software safer to ship.</p>
+<div class="acts" id="links"><a class="btn fill" href="#projects">See my projects</a><a class="btn" href="#contact">Contact me</a></div></div>
+<div class="face"><img src="photo.webp" alt="Portrait of Aman Singh" width="1000" height="1000"></div>
+</div></section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px clamp(32px,6vw,88px)}
+.about p+p{margin-top:16px}
+dl{margin:0;display:grid;gap:16px}dt{font-weight:700}dd{margin:0;color:var(--soft)}
+@media(max-width:760px){.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about"><div class="w"><h2>About me</h2><div class="about">
+<div><p>I like making software dependable: good tests, automated checks and tools that catch problems before customers do. At Ericsson I do that for financial services software.</p>
+<p>I’m also interested in applied AI. At work I’ve built tracking for AI-assisted commits, and as a student I trained a neural network on brain scans.</p>
+<p>Away from the keyboard you’ll find me travelling, or telling jokes that mostly land.</p></div>
+<dl><div><dt>Languages</dt><dd>Java, Python, SQL, C</dd></div>
+<div><dt>Machine learning</dt><dd>TensorFlow, Keras, scikit-learn</dd></div>
+<div><dt>Web and databases</dt><dd>Flask, MySQL, SQLite</dd></div>
+<div><dt>Delivery</dt><dd>Docker, Kubernetes, Jenkins, Spinnaker, Git</dd></div></dl>
+</div></div></section>
+
+<style>
+.edu{background:var(--mint)}
+.edu .card{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 32px;align-items:center}
+.edu b{font:700 40px/1 Quicksand,sans-serif;display:block}
+.award{margin-top:22px}
+@media(max-width:600px){.edu .card{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="edu" id="education"><div class="w"><h2>Education</h2>
+<div class="card"><div><h3>Indian Institute of Information Technology, Nagpur</h3><p>B.Tech in Electronics and Communication</p><p class="when">July 2019 to June 2023</p></div><div><b>7.56</b>CGPA</div></div>
+<p class="award"><strong>Competitive programming:</strong> global rank 43 of more than 3,500 in CodeChef’s March Long Two 2022, and qualified in Google Code Jam 2022.</p>
+</div></section>
+
+<style>
+.exp .card+.card{margin-top:22px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 24px;margin-bottom:16px}
+</style>
+<section class="exp" id="experience"><div class="w"><h2>Experience</h2>
+<div class="card"><div class="head"><h3>Senior Software Engineer, Ericsson</h3><span class="when">July 2023 to now, Gurugram</span></div>
+<ul><li>Raised code coverage from <strong>50% to 95%</strong> with end-to-end tests for critical business workflows.</li>
+<li>Built security and analytics tools, including a security dashboard, vulnerability analysis and predictive analysis.</li>
+<li>Automated engineering work: pre-merge checks, third-party dependency analysis, tracking of AI-assisted commits and CI/CD workflow improvements.</li>
+<li>Shortlisted in an AI hackathon.</li></ul></div>
+<div class="card"><div class="head"><h3>Software Developer Intern, Ericsson</h3><span class="when">June to December 2022, Gurugram</span></div>
+<ul><li>Built and maintained Java services for Ericsson Wallet Platform, which has more than <strong>159 million active wallets</strong>.</li>
+<li>Added sensitive-data masking, clearer batch upload errors, better logging and unit tests.</li></ul></div>
+</div></section>
+
+<style>
+.proj{background:var(--sky)}
+.stack{color:var(--soft);font-size:16px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.two .card{display:flex;flex-direction:column;align-items:flex-start;gap:10px}.two a{font-weight:700;color:var(--deep);margin-top:auto;min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="proj" id="projects"><div class="w"><h2>Projects</h2>
+<div class="two">
+<div class="card"><h3>Alzheimer’s detection from MRI</h3><p>A neural network that sorts brain scan patches into Alzheimer’s, mild impairment and healthy, trained on 219 ADNI scans.</p><p>Validation accuracy came out above 98%. I split the data by patch, not by patient, so the true figure is likely lower.</p><p class="stack">Python, Keras, NumPy</p><a href="https://github.com/Aman0307/Alzheimer-s-Disease-Detection">View on GitHub</a></div>
+<div class="card"><h3>Custom search engine</h3><p>A web app that re-ranks Google results, so thin pages and pages with more trackers than usual sink to the bottom.</p><p>It checks each page’s scripts and links against a public blocklist and saves the results.</p><p class="stack">Python, Flask, SQLite, Google API</p><a href="https://github.com/Aman0307/Custom-Search-Engine">View on GitHub</a></div>
+</div></div></section>
+
+<style>
+.end h2{margin-bottom:14px}
+.mail{font:700 clamp(21px,3.4vw,34px) Quicksand,sans-serif;overflow-wrap:anywhere;display:inline-block;margin:24px 0}
+</style>
+<section class="end" id="contact"><div class="w"><h2>Contact me</h2>
+<p>Hiring, or want to talk about engineering or AI? Email is the best way to reach me.</p>
+<a class="mail" href="mailto:amansingh5123@gmail.com">amansingh5123@gmail.com</a>
+<div class="acts"><button class="btn fill" id="copy">Copy email</button><a class="btn" href="https://www.linkedin.com/in/aman-singh-005776215/">LinkedIn</a><a class="btn" href="https://github.com/Aman0307">GitHub</a><a class="btn" href="https://leetcode.com/amansingh5123/">LeetCode</a></div>
+</div></section>
+
+<script>
+{
+// Paste a link between the quotes and its button appears at the top of the page.
+const LINKS={'Resume':''};
+const $=i=>document.getElementById(i);
+for(const [t,u] of Object.entries(LINKS))if(u){const a=document.createElement('a');a.className='btn';a.href=u;a.textContent=t;$('links').append(a)}
+$('copy').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('amansingh5123@gmail.com');b.textContent='Copied'}catch{b.textContent='Select it above'}setTimeout(()=>b.textContent='Copy email',2000)};
+}
+</script>
+</body>
+</html>
