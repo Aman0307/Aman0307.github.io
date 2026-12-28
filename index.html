@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Aman Singh, software engineer</title>
-<meta name="claude:search" content="Personal portfolio website of Aman Singh, Senior Software Engineer at Ericsson. Clear sections for about, education, experience, projects and contact, in soft light green and beige. Projects cover machine learning on MRI scans and a custom search engine.">
+<meta name="claude:search" content="Personal portfolio website of Aman Singh, Senior Software Engineer at Ericsson. Clear sections for about, education, experience, projects and contact, in soft light green and beige. Projects cover PrepForge, an AI interviewer with a demo video, plus machine learning on MRI scans and a custom search engine.">
 <meta name="description" content="Aman Singh, Senior Software Engineer at Ericsson, working in Java, Python and DevOps automation.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Quicksand:wght@600;700&display=swap">
@@ -99,11 +99,22 @@ dl{margin:0;display:grid;gap:16px}dt{font-weight:700}dd{margin:0;color:var(--sof
 <style>
 .proj{background:var(--sky)}
 .stack{color:var(--soft);font-size:16px}
+.main{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px clamp(24px,3.5vw,44px);align-items:center;margin-bottom:22px}
+.main video{display:block;width:100%;aspect-ratio:16/9;border-radius:14px;background:var(--fill);border:1px solid var(--line)}
+.main h3{font-size:28px}.main p{margin:10px 0 16px}.main .stack{margin:16px 0}.main figure{margin:0}.main figcaption{margin-top:10px;font-size:15px;color:var(--soft)}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 .two .card{display:flex;flex-direction:column;align-items:flex-start;gap:10px}.two a{font-weight:700;color:var(--deep);margin-top:auto;min-height:44px;display:inline-flex;align-items:center}
-@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:820px){.main,.two{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="proj" id="projects"><div class="w"><h2>Projects</h2>
+<div class="card main">
+<figure><video controls playsinline preload="metadata" poster="prepforge-poster.jpg" aria-label="PrepForge demo: a coding interview from first question to feedback"><source src="prepforge-demo.mp4" type="video/mp4"><a href="prepforge-demo.mp4">Download the demo video</a></video>
+<figcaption>68-second demo, no sound. A condensed replay of a real practice interview.</figcaption></figure>
+<div><h3>PrepForge</h3>
+<p>An AI interviewer for software engineers with two to five years of experience. It makes you explain your approach, then scores the conversation as well as the code.</p>
+<ul><li>Six interview stages, from clarifying questions to follow-ups</li><li>A study plan that adapts to your weak areas</li><li>The model grades answers, while tested code sets the plan</li></ul>
+<p class="stack">Next.js, TypeScript, PostgreSQL, Prisma, Groq LLMs. Built with Claude as a coding assistant.</p></div>
+</div>
 <div class="two">
 <div class="card"><h3>Alzheimer’s detection from MRI</h3><p>A neural network that sorts brain scan patches into Alzheimer’s, mild impairment and healthy, trained on 219 ADNI scans.</p><p>Validation accuracy came out above 98%. I split the data by patch, not by patient, so the true figure is likely lower.</p><p class="stack">Python, Keras, NumPy</p><a href="https://github.com/Aman0307/Alzheimer-s-Disease-Detection">View on GitHub</a></div>
 <div class="card"><h3>Custom search engine</h3><p>A web app that re-ranks Google results, so thin pages and pages with more trackers than usual sink to the bottom.</p><p>It checks each page’s scripts and links against a public blocklist and saves the results.</p><p class="stack">Python, Flask, SQLite, Google API</p><a href="https://github.com/Aman0307/Custom-Search-Engine">View on GitHub</a></div>
