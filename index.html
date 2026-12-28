@@ -101,7 +101,7 @@ dl{margin:0;display:grid;gap:16px}dt{font-weight:700}dd{margin:0;color:var(--sof
 .stack{color:var(--soft);font-size:16px}
 .main{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px clamp(24px,3.5vw,44px);align-items:center;margin-bottom:22px}
 .main video{display:block;width:100%;aspect-ratio:16/9;border-radius:14px;background:var(--fill);border:1px solid var(--line)}
-.main h3{font-size:28px}.main p{margin:10px 0 16px}.main .stack{margin:16px 0}.main figure{margin:0}.main figcaption{margin-top:10px;font-size:15px;color:var(--soft)}
+.main h3{font-size:28px}.main p{margin:10px 0 16px}.main .stack{margin:16px 0}.main figure{margin:0}.main ul{grid-column:1/-1}.main figcaption{margin-top:10px;font-size:15px;color:var(--soft)}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 .two .card{display:flex;flex-direction:column;align-items:flex-start;gap:10px}.two a{font-weight:700;color:var(--deep);margin-top:auto;min-height:44px;display:inline-flex;align-items:center}
 @media(max-width:820px){.main,.two{grid-template-columns:minmax(0,1fr)}}
@@ -111,9 +111,13 @@ dl{margin:0;display:grid;gap:16px}dt{font-weight:700}dd{margin:0;color:var(--sof
 <figure><video controls playsinline preload="metadata" poster="prepforge-poster-2.jpg" aria-label="PrepForge demo: a coding interview from first question to feedback"><source src="prepforge-demo-2.mp4" type="video/mp4"><a href="prepforge-demo-2.mp4">Download the demo video</a></video>
 <figcaption>74-second demo, no sound. A condensed replay of a real practice interview.</figcaption></figure>
 <div><h3>PrepForge</h3>
-<p>An AI interviewer for software engineers with two to five years of experience. It makes you explain your approach, then scores the conversation as well as the code.</p>
-<ul><li>Six interview stages, from clarifying questions to follow-ups</li><li>A study plan that adapts to your weak areas</li><li>The model grades answers, while tested code sets the plan</li></ul>
+<p>A realistic AI mock interviewer for software engineers. It asks you to explain your approach and answer follow-ups, then scores the whole conversation, not only your code.</p>
 <p class="stack">Next.js, TypeScript, PostgreSQL, Prisma, Groq LLMs. Built with Claude as a coding assistant.</p></div>
+<ul><li><strong>Coding interviews:</strong> six stages (clarify, approach, complexity, code, test, follow-up), with a timer and an in-browser editor.</li>
+<li><strong>Object-oriented design interviews:</strong> you clarify the requirements, identify the classes, submit your design and handle a change request.</li>
+<li>Hints that are written in advance and recorded in your feedback.</li>
+<li>Honest feedback that quotes your own words, and a readiness score that counts skills you haven’t practised as zero.</li>
+<li>A study plan built from your weak areas and your interview date.</li></ul>
 </div>
 <div class="two">
 <div class="card"><h3>Alzheimer’s detection from MRI</h3><p>A neural network that sorts brain scan patches into Alzheimer’s, mild impairment and healthy, trained on 219 ADNI scans.</p><p>Validation accuracy came out above 98%. I split the data by patch, not by patient, so the true figure is likely lower.</p><p class="stack">Python, Keras, NumPy</p><a href="https://github.com/Aman0307/Alzheimer-s-Disease-Detection">View on GitHub</a></div>
